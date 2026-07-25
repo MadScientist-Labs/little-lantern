@@ -12,6 +12,10 @@ Little Lantern itself is completely free. You only pay any API charges from the 
 
 Little Lantern is community software released into the public domain. You are welcome to modify it, build integrations, host your own version, and share what you create. The standard release is designed for local use; custom versions require their own setup, security, maintenance, and technical support.
 
+### 📖 Helpful Guides Included
+* [How to Save Money & Optimize AI Tokens](./08_Money_and_Tokens.md) — Tips on managing context-scrolling and token usage to lower your API costs.
+* [OpenRouter Cheapest and Safest Settings Guide (PDF)](./OpenRouter_Change%20These%20Settings%20First.pdf) — A step-by-step visual walkthrough to protect your wallet and optimize your API setup.
+
 <p align="center">
   <img src="assets/front_chat_lumen.png" alt="Little Lantern chat screen showing Lumen victory message" width="900">
 </p>
