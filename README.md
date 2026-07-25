@@ -105,13 +105,15 @@ That's a deliberate line, not a missing feature. It's also far cheaper: because 
 
 ## For the technically curious
 
-**What it is.** A single-page app in plain **HTML / CSS / vanilla JS** — no framework, no bundler, no npm, no build step. Three files do the work: `index.html`, `app.js`, `styles.css`. Plus `start.py`, a tiny local server on Python's standard library (no pip installs). You can read the whole thing in an afternoon.
+**What it is.** A single-page app in plain **HTML / CSS / vanilla JS** — no framework, no bundler, no npm, no build step. Three files do the work: `index.html`, `app.js`, `styles.css`. Plus `start.py`, a tiny local server on Python's standard library (no pip installs). You can read the whole thing in an afternoon. 
 
 **How you run it.** `start.py` serves the app on `127.0.0.1:3000` and opens a tab. Nothing daemonises, nothing autostarts, nothing listens for the outside world.
 
 **Where your data lives.** Entirely in your browser's **localStorage** — companions, About You, memory books, settings, chat autosave. No database, no server-side storage, no account, no telemetry. Portability is a plain **JSON export/import** in the Machine Room (keys deliberately excluded).
 
 **Where your keys go.** Your API keys sit in localStorage. Every request fires **straight from your browser to the provider** via `fetch()` — it doesn't pass through a server in the middle, because there is no backend. The app on your machine is the whole thing.
+
+**How it was tested.** Two beta rounds; red-teamed and blue-teamed before release.
 
 **What the local server actually does.** Two jobs: serve the files, and handle the few things a browser tab can't — web search and URL fetch (proxied locally past CORS), image generation, and file read/search/write that is **hard-locked to a Working Directory you choose** (a `realpath` + `commonpath` guard rejects any path that escapes the folder, so a companion can't wander your filesystem).
 
@@ -121,7 +123,7 @@ That's a deliberate line, not a missing feature. It's also far cheaper: because 
 
 **CC0 1.0 Universal — public domain.** Read it, fork it, gut it, sell it, ship your own — no permission, no credit required. See [LICENSE](LICENSE).
 
-This is deliberate: nobody can fence Little Lantern off or resell it as the only way in. It's yours as much as anyone's.
+This is deliberate: nobody can fence Little Lantern off, start suddenly charging, or resell it as the only way in. It's yours as much as anyone's.
 
 ---
 
